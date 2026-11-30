@@ -1,53 +1,113 @@
 {
-  "generated_at": "2026-11-27T14:30:35.983682",
-  "total": 25,
+  "generated_at": "2026-11-30T07:20:09.914956",
+  "total": 36,
   "sources": {
     "nonghyup_bid": {
       "name": "범농협 통합구매",
       "url": "https://www.nonghyup.com/ecenter/bid/bidList.do",
       "count": 10,
       "status": "ok",
-      "last_crawled": "2026-11-27T14:28:59.348855"
+      "last_crawled": "2026-11-30T07:18:49.487709"
     },
     "nhfngroup": {
       "name": "NH농협금융지주",
       "url": "https://www.nhfngroup.com/user/indexSub.do?codyMenuSeq=1102093359&siteId=nhfngroup",
       "count": 0,
       "status": "empty",
-      "last_crawled": "2026-11-27T14:29:01.199997"
+      "last_crawled": "2026-11-30T07:18:51.262569"
     },
     "nhabgroup": {
       "name": "농협경제지주",
       "url": "http://www.nhabgroup.com/user/indexSub.do?codyMenuSeq=602309274&siteId=nhabgroup",
       "count": 15,
       "status": "ok",
-      "last_crawled": "2026-11-27T14:29:03.339084"
+      "last_crawled": "2026-11-30T07:18:54.318261"
     },
     "nhcapital": {
       "name": "NH농협캐피탈",
       "url": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
-      "count": 0,
-      "status": "empty",
-      "last_crawled": "2026-11-27T14:29:25.759007"
+      "count": 11,
+      "status": "ok",
+      "last_crawled": "2026-11-30T07:18:59.574980"
     },
     "nhfire": {
       "name": "NH농협손해보험",
       "url": "https://www.nhfire.co.kr/company/bbs/tenderList.nhfire",
       "count": 0,
       "status": "empty",
-      "last_crawled": "2026-11-27T14:30:05.882733"
+      "last_crawled": "2026-11-30T07:19:39.813408"
     },
     "nhlife": {
       "name": "NH농협생명보험",
       "url": "https://www.nhlife.co.kr/ho/ci/HOCI0008M00.nhl",
       "count": 0,
       "status": "empty",
-      "last_crawled": "2026-11-27T14:30:35.939470"
+      "last_crawled": "2026-11-30T07:20:09.871727"
     }
   },
   "items": [
     {
-      "id": "nonghyup_bid_5493b0",
+      "id": "nonghyup_bid_e256c1",
+      "source_id": "nonghyup_bid",
+      "source_name": "범농협 통합구매",
+      "title": "고령축산물공판장 우 부산물(혈) 판매계약 입찰공고",
+      "date": "2026-11-30",
+      "deadline": null,
+      "link": "https://www.nonghyup.com#none",
+      "category": "입찰공고",
+      "is_new": true,
+      "crawled_at": "2026-11-30T07:18:49.486346"
+    },
+    {
+      "id": "nonghyup_bid_a3d8d5",
+      "source_id": "nonghyup_bid",
+      "source_name": "범농협 통합구매",
+      "title": "고령축산물공판장 우 부산물(원피) 판매계약 입찰공고",
+      "date": "2026-11-30",
+      "deadline": null,
+      "link": "https://www.nonghyup.com#none",
+      "category": "입찰공고",
+      "is_new": true,
+      "crawled_at": "2026-11-30T07:18:49.486443"
+    },
+    {
+      "id": "nonghyup_bid_671b97",
+      "source_id": "nonghyup_bid",
+      "source_name": "범농협 통합구매",
+      "title": "고령축산물공판장 사업장 폐기물 위탁처리 용역 입찰 계약",
+      "date": "2026-11-30",
+      "deadline": null,
+      "link": "https://www.nonghyup.com#none",
+      "category": "입찰공고",
+      "is_new": true,
+      "crawled_at": "2026-11-30T07:18:49.486509"
+    },
+    {
+      "id": "nonghyup_bid_a61493",
+      "source_id": "nonghyup_bid",
+      "source_name": "범농협 통합구매",
+      "title": "농협안성농식품물류센터 DAS 분배시스템 설비 교체 입찰",
+      "date": "2026-11-30",
+      "deadline": null,
+      "link": "https://www.nonghyup.com#none",
+      "category": "입찰공고",
+      "is_new": true,
+      "crawled_at": "2026-11-30T07:18:49.486564"
+    },
+    {
+      "id": "nonghyup_bid_5a47d3",
+      "source_id": "nonghyup_bid",
+      "source_name": "범농협 통합구매",
+      "title": "『(공통)2027년 브로드컴 Tanzu 플랫폼 SW 구독』 일반경쟁입찰 공고",
+      "date": "2026-11-30",
+      "deadline": null,
+      "link": "https://www.nonghyup.com#none",
+      "category": "입찰공고",
+      "is_new": true,
+      "crawled_at": "2026-11-30T07:18:49.486615"
+    },
+    {
+      "id": "nonghyup_bid_9fc766",
       "source_id": "nonghyup_bid",
       "source_name": "범농협 통합구매",
       "title": "농협 성남유통센터 수산(소매) 판매용역 도급업무 입찰공고",
@@ -56,10 +116,10 @@
       "link": "https://www.nonghyup.com#none",
       "category": "입찰공고",
       "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347416"
+      "crawled_at": "2026-11-30T07:18:49.486670"
     },
     {
-      "id": "nonghyup_bid_73ee89",
+      "id": "nonghyup_bid_7d8b57",
       "source_id": "nonghyup_bid",
       "source_name": "범농협 통합구매",
       "title": "부천축산물공판장 우 혈 판매 입찰공고",
@@ -68,10 +128,10 @@
       "link": "https://www.nonghyup.com#none",
       "category": "입찰공고",
       "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347549"
+      "crawled_at": "2026-11-30T07:18:49.486727"
     },
     {
-      "id": "nonghyup_bid_24e1fe",
+      "id": "nonghyup_bid_ce76ec",
       "source_id": "nonghyup_bid",
       "source_name": "범농협 통합구매",
       "title": "농협나주축산물공판장 경매장 및 지육상차 도급 계약 입찰 공고",
@@ -80,10 +140,10 @@
       "link": "https://www.nonghyup.com#none",
       "category": "입찰공고",
       "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347619"
+      "crawled_at": "2026-11-30T07:18:49.486780"
     },
     {
-      "id": "nonghyup_bid_8afd06",
+      "id": "nonghyup_bid_54ce6f",
       "source_id": "nonghyup_bid",
       "source_name": "범농협 통합구매",
       "title": "『(증권)x86서버 이기종 구매(백업시스템 재구축)』 일반경쟁입찰 공고",
@@ -92,10 +152,10 @@
       "link": "https://www.nonghyup.com#none",
       "category": "입찰공고",
       "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347676"
+      "crawled_at": "2026-11-30T07:18:49.486847"
     },
     {
-      "id": "nonghyup_bid_4c7dee",
+      "id": "nonghyup_bid_ede8ae",
       "source_id": "nonghyup_bid",
       "source_name": "범농협 통합구매",
       "title": "『(공통)MSSQL DBMS SW 구매(2차 시스템SW 통합도입)』 일반경쟁입찰 공고",
@@ -104,10 +164,10 @@
       "link": "https://www.nonghyup.com#none",
       "category": "입찰공고",
       "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347727"
+      "crawled_at": "2026-11-30T07:18:49.486894"
     },
     {
-      "id": "nhabgroup_ae20a5",
+      "id": "nhabgroup_8ba89e",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "농협안성농식품물류센터 DAS 분배시스템 설비 교체 입찰",
@@ -116,70 +176,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5905712&id=",
       "category": "입찰공고",
       "is_new": true,
-      "crawled_at": "2026-11-27T14:29:03.338152"
+      "crawled_at": "2026-11-30T07:18:54.317334"
     },
     {
-      "id": "nonghyup_bid_c99e0f",
-      "source_id": "nonghyup_bid",
-      "source_name": "범농협 통합구매",
-      "title": "(축산경제) ‘27년 범농협 RPA 통합운영 UiPath S/W 구매입찰 공고",
-      "date": "2026-11-25",
-      "deadline": null,
-      "link": "https://www.nonghyup.com#none",
-      "category": "입찰공고",
-      "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347784"
-    },
-    {
-      "id": "nonghyup_bid_90469e",
-      "source_id": "nonghyup_bid",
-      "source_name": "범농협 통합구매",
-      "title": "농협나주축산물공판장 돈 부산물 전처리 도급 계약 입찰 공고",
-      "date": "2026-11-25",
-      "deadline": null,
-      "link": "https://www.nonghyup.com#none",
-      "category": "입찰공고",
-      "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347846"
-    },
-    {
-      "id": "nonghyup_bid_829e26",
-      "source_id": "nonghyup_bid",
-      "source_name": "범농협 통합구매",
-      "title": "농협은행 보유 부동산 매각 공고",
-      "date": "2026-11-25",
-      "deadline": null,
-      "link": "https://www.nonghyup.com#none",
-      "category": "입찰공고",
-      "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347902"
-    },
-    {
-      "id": "nonghyup_bid_666d91",
-      "source_id": "nonghyup_bid",
-      "source_name": "범농협 통합구매",
-      "title": "음성축산물공판장 우혈 판매 입찰 공고",
-      "date": "2026-11-25",
-      "deadline": null,
-      "link": "https://www.nonghyup.com#none",
-      "category": "입찰공고",
-      "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.347952"
-    },
-    {
-      "id": "nonghyup_bid_430294",
-      "source_id": "nonghyup_bid",
-      "source_name": "범농협 통합구매",
-      "title": "무기질비료(일반) 입찰 공고",
-      "date": "2026-11-25",
-      "deadline": null,
-      "link": "https://www.nonghyup.com#none",
-      "category": "입찰공고",
-      "is_new": true,
-      "crawled_at": "2026-11-27T14:28:59.348001"
-    },
-    {
-      "id": "nhabgroup_7e0fad",
+      "id": "nhabgroup_846cbb",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "축산자재 구매 재공고입찰(휠로더)",
@@ -188,10 +188,22 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5905664&id=",
       "category": "입찰공고",
       "is_new": true,
-      "crawled_at": "2026-11-27T14:29:03.338215"
+      "crawled_at": "2026-11-30T07:18:54.317397"
     },
     {
-      "id": "nhabgroup_b03bdf",
+      "id": "nhcapital_5e41da",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "「오토자산 사후관리 웹시스템 구축」 사업 입찰공고",
+      "date": "2026-11-24",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": true,
+      "crawled_at": "2026-11-30T07:18:59.573351"
+    },
+    {
+      "id": "nhabgroup_ae1eb6",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "나주축산물공판장 가공장 임대사업자 선정 입찰",
@@ -199,11 +211,11 @@
       "deadline": null,
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5905539&id=",
       "category": "입찰공고",
-      "is_new": true,
-      "crawled_at": "2026-11-27T14:29:03.338266"
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:54.317448"
     },
     {
-      "id": "nhabgroup_d89bc3",
+      "id": "nhabgroup_f1e1bf",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "종돈개량사업소 종돈영업 도급계약 입찰공고",
@@ -212,10 +224,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5905421&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338318"
+      "crawled_at": "2026-11-30T07:18:54.317494"
     },
     {
-      "id": "nhabgroup_f4eb99",
+      "id": "nhabgroup_6fd44c",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "공판사업 지속 발전을 위한 경쟁력 강화 방안 연구용역 입찰공고",
@@ -224,10 +236,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5905391&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338387"
+      "crawled_at": "2026-11-30T07:18:54.317551"
     },
     {
-      "id": "nhabgroup_8900f1",
+      "id": "nhabgroup_0f4312",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "종돈개량사업소 대마 2농장 도급용역계약 입찰공고 (재공고)",
@@ -236,10 +248,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5905247&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338435"
+      "crawled_at": "2026-11-30T07:18:54.317599"
     },
     {
-      "id": "nhabgroup_4e9ceb",
+      "id": "nhabgroup_42b936",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "2026년「김장철맞이 한돈 소비촉진 할인행사」참여매장 목록",
@@ -248,10 +260,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5905111&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338481"
+      "crawled_at": "2026-11-30T07:18:54.317645"
     },
     {
-      "id": "nhabgroup_9a316b",
+      "id": "nhabgroup_ea9659",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "축산자재 구매 입찰 공고(휠로더)",
@@ -260,10 +272,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5905108&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338526"
+      "crawled_at": "2026-11-30T07:18:54.317691"
     },
     {
-      "id": "nhabgroup_70c387",
+      "id": "nhabgroup_34f8ff",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "나주축산물공판장 우 부산물 전처리 도급 입찰",
@@ -272,10 +284,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5904991&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338570"
+      "crawled_at": "2026-11-30T07:18:54.317736"
     },
     {
-      "id": "nhabgroup_241778",
+      "id": "nhabgroup_94cf04",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "한육우 군납육 생산도급 입찰",
@@ -284,10 +296,22 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5904943&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338614"
+      "crawled_at": "2026-11-30T07:18:54.317781"
     },
     {
-      "id": "nhabgroup_ab6044",
+      "id": "nhcapital_2f06af",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈 26년 제4차 부실채권 매각 주간사(회계법인) 재입찰 공고_1차 입찰 결과 유찰에 따른 재공고",
+      "date": "2026-11-10",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573416"
+    },
+    {
+      "id": "nhabgroup_26e2dd",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "종돈개량사업소 대마 2농장 도급용역계약 입찰공고",
@@ -296,10 +320,58 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5904729&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338656"
+      "crawled_at": "2026-11-30T07:18:54.317844"
     },
     {
-      "id": "nhabgroup_f1ed0e",
+      "id": "nhcapital_22713f",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈 26년 제4차 부실채권 매각 주간사(회계법인) 입찰 공고",
+      "date": "2026-11-03",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573469"
+    },
+    {
+      "id": "nhcapital_51aa00",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈 새도약기금 대상 채권 매각사실 공지(계약번호:A26092)",
+      "date": "2026-10-29",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573521"
+    },
+    {
+      "id": "nhcapital_06934a",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈 26년 제3차 채권 매각 사실 공지",
+      "date": "2026-10-29",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573571"
+    },
+    {
+      "id": "nhcapital_8cce03",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈(주) 구사옥 원상복구 공사업체 선정 입찰 공고",
+      "date": "2026-10-23",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573628"
+    },
+    {
+      "id": "nhabgroup_f116fd",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "축산자재 구매 재공고입찰(초음파 육질진단기)",
@@ -308,10 +380,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5904109&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338699"
+      "crawled_at": "2026-11-30T07:18:54.317888"
     },
     {
-      "id": "nhabgroup_607036",
+      "id": "nhabgroup_b09083",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "농협 안성팜랜드 온라인티켓 판매대행 영업사 선정 입찰 재공고",
@@ -320,10 +392,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5904100&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338741"
+      "crawled_at": "2026-11-30T07:18:54.317937"
     },
     {
-      "id": "nhabgroup_36c3a0",
+      "id": "nhabgroup_027044",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "축산자재 구매 입찰 공고(초음파 육질진단기)",
@@ -332,10 +404,10 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5903535&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338783"
+      "crawled_at": "2026-11-30T07:18:54.317981"
     },
     {
-      "id": "nhabgroup_6c4927",
+      "id": "nhabgroup_9516e5",
       "source_id": "nhabgroup",
       "source_name": "농협경제지주",
       "title": "농협경제지주 태양광 발전부지 지붕 임대사업 입찰공고",
@@ -344,7 +416,67 @@
       "link": "http://www.nhabgroup.comboardList.do?command=view&page=1&boardId=5121866&boardSeq=5903298&id=",
       "category": "입찰공고",
       "is_new": false,
-      "crawled_at": "2026-11-27T14:29:03.338831"
+      "crawled_at": "2026-11-30T07:18:54.318024"
+    },
+    {
+      "id": "nhcapital_547429",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈(주) 신사옥 이전 수행업체 선정",
+      "date": "2026-10-02",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573679"
+    },
+    {
+      "id": "nhcapital_e7b752",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈 회의실 예약시스템 솔루션 구축 입찰공고",
+      "date": "2026-09-28",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573756"
+    },
+    {
+      "id": "nhcapital_af8134",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈 복합기(장비, 서버, 솔루션)렌탈 업체 선정",
+      "date": "2026-09-23",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573820"
+    },
+    {
+      "id": "nhcapital_dd4d28",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "(재공고)「비대면 본인확인 강화 시스템 도입」사업 입찰공고",
+      "date": "2026-08-28",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573874"
+    },
+    {
+      "id": "nhcapital_3d06fd",
+      "source_id": "nhcapital",
+      "source_name": "NH농협캐피탈",
+      "title": "NH농협캐피탈 26년 제3차 부실채권 매각 주간사(회계법인) 재입찰 공고_1차 입찰 결과 유찰에 따른 재공고",
+      "date": "2026-08-11",
+      "deadline": null,
+      "link": "https://www.nhcapital.co.kr/customer/customer/customerManageposts/selectManagepostsNoticeList.nh",
+      "category": "입찰공고",
+      "is_new": false,
+      "crawled_at": "2026-11-30T07:18:59.573976"
     }
   ]
 }
